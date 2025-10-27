@@ -46,3 +46,14 @@ let V = x ** 3
 console.log(V);
 
 
+let x = 3
+let V = x ** 3
+console.log(V);
+
+let x = 3
+let V = x ** 3
+console.log(V);
+let x = 3
+let V = x ** 3
+console.log(V);
+
